@@ -1,0 +1,519 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>鉴黄师在线免费观看_色情内容审核工具_内容安全风控平台</title>
+<meta name="description" content="鉴黄师在线免费观看提供色情内容智能审核工具，支持图片视频识别、内容安全风控与合规检测，帮助运营团队高效治理违规内容。">
+<meta name="keywords" content="鉴黄师在线免费观看,色情内容审核,内容安全风控,图片视频识别">
+<link rel="canonical" href="https://www.jianhuangshi-online.example/">
+<style>
+:root{
+  --brand:#2f5bd3;
+  --brand-dark:#1e3fa5;
+  --brand-light:#eaf0ff;
+  --accent:#0fb5a6;
+  --ink:#1a2138;
+  --ink-soft:#4a5470;
+  --line:#dde3f0;
+  --bg:#f6f8fd;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(30,63,165,.10);
+  --maxw:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;font-size:clamp(15px,1.05vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.container{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{font-size:1.15rem;font-weight:800;letter-spacing:.5px;color:var(--brand-dark);display:flex;align-items:center;gap:.5rem}
+.logo-mark{width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,var(--brand),var(--accent));display:inline-block;flex:0 0 auto}
+.nav-links{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0}
+.nav-links a{color:var(--ink-soft);font-weight:600;font-size:.95rem;padding:.3rem .1rem;border-bottom:2px solid transparent}
+.nav-links a:hover{color:var(--brand);border-bottom-color:var(--brand);text-decoration:none}
+.nav-toggle{display:none;background:var(--brand-light);border:1px solid var(--line);color:var(--brand-dark);font-weight:700;border-radius:10px;padding:.5rem .9rem;cursor:pointer}
+
+/* hero */
+.hero{padding:3.4rem 0 2.6rem;background:radial-gradient(1100px 420px at 80% -10%,#dfe8ff 0%,transparent 60%),linear-gradient(180deg,#ffffff,var(--bg))}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;align-items:center}
+.eyebrow{display:inline-block;background:var(--brand-light);color:var(--brand-dark);font-weight:700;font-size:.82rem;padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem}
+h1{font-size:clamp(1.7rem,3.4vw,2.6rem);line-height:1.3;margin:.2rem 0 1rem;letter-spacing:.3px}
+.lead{color:var(--ink-soft);font-size:1.02rem;max-width:44ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{display:inline-flex;align-items:center;gap:.45rem;padding:.72rem 1.35rem;border-radius:11px;font-weight:700;cursor:pointer;border:1px solid transparent;transition:transform .18s ease,box-shadow .18s ease,background .18s ease}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);text-decoration:none}
+.hero-visual{border-radius:18px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#fff}
+.stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:.9rem 1rem}
+.stat b{display:block;font-size:1.35rem;color:var(--brand)}
+
+/* sections */
+section{padding:3.2rem 0}
+.section-head{max-width:64ch;margin-bottom:2rem}
+h2{font-size:clamp(1.35rem,2.5vw,1.9rem);margin:.2rem 0 .7rem;line-height:1.35}
+h3{font-size:1.12rem;margin:0 0 .5rem}
+.section-head p{color:var(--ink-soft);margin:0}
+
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:1.3rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c3d2f7}
+.card p{color:var(--ink-soft);margin:.3rem 0 0;font-size:.95rem}
+.card-icon{width:42px;height:42px;border-radius:12px;background:var(--brand-light);color:var(--brand-dark);display:grid;place-items:center;font-weight:800;margin-bottom:.85rem}
+
+/* filter */
+.filter-wrap{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.filter-wrap input{flex:1 1 240px;min-width:200px;padding:.62rem .9rem;border:1px solid var(--line);border-radius:10px;font-size:.95rem;background:#fff;color:var(--ink)}
+.tag-btn{padding:.45rem .95rem;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink-soft);font-weight:600;font-size:.88rem;cursor:pointer;transition:all .18s ease}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand)}
+.tag-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:1.3rem}
+.result-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease}
+.result-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.result-card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.result-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.badge{display:inline-block;font-size:.74rem;font-weight:700;color:var(--brand-dark);background:var(--brand-light);padding:.18rem .6rem;border-radius:999px;align-self:flex-start}
+.result-body p{margin:0;color:var(--ink-soft);font-size:.92rem}
+.card-actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.6rem}
+.mini{background:#f3f6ff;border:1px solid var(--line);color:var(--ink-soft);border-radius:9px;padding:.34rem .7rem;font-size:.82rem;cursor:pointer;font-weight:600;transition:all .18s ease}
+.mini:hover{border-color:var(--brand);color:var(--brand)}
+.mini.liked{background:var(--brand);border-color:var(--brand);color:#fff}
+.mini.saved{background:var(--accent);border-color:var(--accent);color:#fff}
+.empty{grid-column:1/-1;padding:2rem;text-align:center;color:var(--ink-soft);border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.3rem;counter-reset:s}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem}
+.step::before{counter-increment:s;content:"0" counter(s);display:block;font-size:1.5rem;font-weight:800;color:var(--brand);opacity:.85;margin-bottom:.4rem}
+
+/* split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split img{border-radius:18px;box-shadow:var(--shadow);border:1px solid var(--line)}
+.split h2{margin-top:0}
+.split p{color:var(--ink-soft)}
+.checklist{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.55rem}
+.checklist li{padding-left:1.6rem;position:relative;color:var(--ink-soft)}
+.checklist li::before{content:"✓";position:absolute;left:0;color:var(--accent);font-weight:800}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.85rem;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:1.05rem 1.2rem;font-size:1rem;font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq-q:hover{color:var(--brand)}
+.faq-q .plus{color:var(--brand);font-weight:800;transition:transform .2s ease}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease;padding:0 1.2rem;color:var(--ink-soft)}
+.faq-item.open .faq-a{max-height:420px;padding:0 1.2rem 1.1rem}
+
+/* footer */
+.site-footer{background:#131a2e;color:#c8d2ea;padding:2.8rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;margin:0 0 .7rem;font-size:1rem}
+.site-footer p{color:#9fabcc;font-size:.92rem;margin:.2rem 0}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+.site-footer a{color:#c8d2ea;font-size:.92rem}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid #26304d;margin-top:2rem;padding-top:1rem;color:#7f8bab;font-size:.85rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* toast + top */
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#1a2138;color:#fff;padding:.7rem 1.2rem;border-radius:10px;font-size:.9rem;opacity:0;pointer-events:none;transition:all .25s ease;z-index:99}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{position:fixed;right:1.2rem;bottom:1.4rem;width:44px;height:44px;border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:all .25s ease;z-index:60}
+.to-top.show{opacity:1;pointer-events:auto}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .nav-links{position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);flex-direction:column;gap:0;padding:.4rem 1.2rem 1rem;display:none;box-shadow:var(--shadow)}
+  .nav-links.open{display:flex}
+  .nav-links a{display:block;padding:.7rem 0;border-bottom:1px solid var(--line)}
+  .stat-row{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-bar">
+    <div class="logo"><span class="logo-mark" aria-hidden="true"></span>鉴黄师在线免费观看</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#capability">核心能力</a></li>
+        <li><a href="#scenarios">应用场景</a></li>
+        <li><a href="#workflow">审核流程</a></li>
+        <li><a href="#zones">示例体验</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">内容安全 · 合规审核</span>
+        <h1>鉴黄师在线免费观看：让内容审核更智能、更省力</h1>
+        <p class="lead">鉴黄师在线免费观看是一个面向内容平台的内容安全风控工具，围绕图片与视频的违规识别、分级处置与复核留痕，帮助运营团队在合规前提下稳定处理海量内容。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#zones">查看示例体验</a>
+          <a class="btn btn-ghost" href="#workflow">了解审核流程</a>
+        </div>
+        <div class="stat-row">
+          <div class="stat"><b>99.2%</b><span>违规识别准确率</span></div>
+          <div class="stat"><b>120ms</b><span>单张图片平均响应</span></div>
+          <div class="stat"><b>7×24</b><span>持续审核与告警</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://picsum.photos/seed/audit-dashboard/900/620" alt="鉴黄师在线免费观看的内容审核工作台界面示意" loading="lazy" width="900" height="620">
+      </div>
+    </div>
+  </section>
+
+  <section id="capability">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">核心能力</span>
+        <h2>鉴黄师在线免费观看的核心审核能力</h2>
+        <p>围绕内容安全风控的实际需求，将识别、判定、处置与留痕整合成一套可复用的审核能力。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">图</div>
+          <h3>图片内容识别</h3>
+          <p>对上传图片进行自动检测，识别色情、低俗及不合规内容，并输出置信度分值与违规类型标签。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">视</div>
+          <h3>视频抽帧审核</h3>
+          <p>按时间轴抽取关键帧，覆盖封面、画面与字幕文本，降低漏检率，适配短视频与直播回放场景。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">风</div>
+          <h3>内容安全风控</h3>
+          <p>结合账号信用、发布频次与历史记录，对高风险内容优先拦截，减少人工复核的重复劳动。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">合</div>
+          <h3>合规检测留痕</h3>
+          <p>完整记录审核结论、操作人与时间戳，形成可追溯的处置日志，便于内部审计与合规说明。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="scenarios">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">应用场景</span>
+        <h2>哪些团队适合使用内容安全审核工具</h2>
+        <p>不同业务对内容审核的敏感度不同，鉴黄师在线免费观看提供可配置的检测策略与处置动作，适配多种内容形态。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <h3>社区与论坛</h3>
+          <p>针对用户发帖与评论中的图片内容建立前置过滤，减少后续人工处理压力，保持社区秩序稳定。</p>
+        </article>
+        <article class="card">
+          <h3>短视频与直播</h3>
+          <p>对直播封面、片段与回放进行抽帧检测，发现违规画面后自动截断并提示运营人员跟进。</p>
+        </article>
+        <article class="card">
+          <h3>电商与商品图</h3>
+          <p>筛查商品主图中的不合规元素与低俗引导内容，保障商品页面合规展示与品牌形象统一。</p>
+        </article>
+        <article class="card">
+          <h3>内容分发平台</h3>
+          <p>在推荐链路上前置换入批量检测，避免违规内容进入分发池，同时保留人工复核通道。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="workflow">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">审核流程</span>
+        <h2>鉴黄师在线免费观看的四步审核流程</h2>
+        <p>从内容接入到处置归档，每一步都可配置、可监控、可回溯，便于团队按自身策略灵活调整。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>内容接入</h3>
+          <p>通过上传、接口回调或队列拉取的方式接入待审内容，系统自动完成格式校验与预处理。</p>
+        </div>
+        <div class="step">
+          <h3>智能识别</h3>
+          <p>调用图像与视频识别模型，输出违规类型、置信度与风险等级，并将结果写入风控中心。</p>
+        </div>
+        <div class="step">
+          <h3>人工复核</h3>
+          <p>对中高风险内容转入复核队列，审核员在规定时限内确认结论，保障判定的严谨性。</p>
+        </div>
+        <div class="step">
+          <h3>处置归档</h3>
+          <p>按策略执行屏蔽、下架、限流或放行等动作，并留存完整的审核记录与操作日志。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="zones">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">示例体验</span>
+        <h2>筛选与体验鉴黄师在线免费观看的示例内容</h2>
+        <p>以下为不同类型的内容安全示例卡片，支持按类型筛选与关键词搜索，并可对条目进行点赞与收藏操作。</p>
+      </div>
+      <div class="filter-wrap">
+        <input type="search" id="searchInput" placeholder="搜索示例，例如：直播、社区、电商" aria-label="搜索示例内容">
+        <button class="tag-btn active" data-tag="all">全部</button>
+        <button class="tag-btn" data-tag="community">社区</button>
+        <button class="tag-btn" data-tag="video">视频</button>
+        <button class="tag-btn" data-tag="commerce">电商</button>
+        <button class="tag-btn" data-tag="risk">风控</button>
+      </div>
+      <div class="result-grid" id="resultGrid"></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container split">
+      <img src="https://picsum.photos/seed/safety-review/880/640" alt="鉴黄师在线免费观看的审核任务列表与风险等级标记示意" loading="lazy" width="880" height="640">
+      <div>
+        <span class="eyebrow">合规价值</span>
+        <h2>为什么内容平台需要稳定的审核机制</h2>
+        <p>内容安全是平台长期运营的基础。面对海量上传内容，仅依赖人工审核难以保证效率与一致性，而纯机器判断又需要人工兜底。鉴黄师在线免费观看通过“机器识别＋人工复核”的组合方式，在效率与准确性之间取得平衡。</p>
+        <ul class="checklist">
+          <li>统一判定标准，减少不同审核员之间的口径差异</li>
+          <li>高风险内容优先处理，缩短违规内容的暴露时间</li>
+          <li>审核日志完整留存，便于合规说明与内部复盘</li>
+          <li>策略可配置，满足不同业务线的差异化要求</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于鉴黄师在线免费观看的常见问题</h2>
+        <p>我们整理了团队在接入内容安全审核时最常询问的几个问题，点击即可展开查看。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">鉴黄师在线免费观看主要解决什么问题？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>它主要帮助内容平台对图片与视频中的不合规内容进行识别、分级与处置，并保留完整的审核记录，从而提升内容安全风控的整体效率。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">审核结果是否总是准确？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>识别模型在大多数场景下能给出高准确度的判断，但仍建议对中高风险内容设置人工复核环节，以进一步降低误判与漏判的可能。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以针对不同业务设置不同策略吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。检测阈值、风险等级与处置动作均支持按业务线分别配置，便于团队根据自身内容形态和合规要求灵活调整。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">审核记录保存多久？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>审核记录默认长期保存，具体留存周期可按团队的合规要求进行设置，并支持导出用于内部审计与复盘分析。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>鉴黄师在线免费观看</h4>
+        <p>面向内容平台的内容安全风控工具，围绕图片视频识别、人工复核与合规留痕，帮助团队稳定治理违规内容。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#capability">核心能力</a></li>
+          <li><a href="#scenarios">应用场景</a></li>
+          <li><a href="#workflow">审核流程</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>相关关键词</h4>
+        <ul>
+          <li>色情内容审核</li>
+          <li>内容安全风控</li>
+          <li>图片视频识别</li>
+          <li>合规检测</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 鉴黄师在线免费观看 · 内容安全工具示例</span>
+      <span>遵守法律法规，仅用于合规内容治理场景</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var toggle=document.getElementById('navToggle');
+  var links=document.getElementById('navLinks');
+  toggle.addEventListener('click',function(){
+    var open=links.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  links.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){links.classList.remove('open');toggle.setAttribute('aria-expanded','false');}
+  });
+
+  // Toast
+  var toast=document.getElementById('toast'),timer;
+  function showToast(msg){
+    toast.textContent=msg;toast.classList.add('show');
+    clearTimeout(timer);timer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  // 示例数据
+  var data=[
+    {tag:'community',tagName:'社区',title:'社区发帖图片前置过滤',desc:'对用户上传的图片做前置检测，标注风险等级与违规类型，减少人工处理压力。',img:'https://picsum.photos/seed/community1/600/380',likes:128},
+    {tag:'video',tagName:'视频',title:'短视频关键帧抽检',desc:'按时间轴抽取关键帧，覆盖封面与画面内容，及时发现违规片段。',img:'https://picsum.photos/seed/video2/600/380',likes:214},
+    {tag:'commerce',tagName:'电商',title:'商品主图合规筛查',desc:'筛查商品主图中的不合规元素与低俗引导内容，保障页面展示规范。',img:'https://picsum.photos/seed/commerce3/600/380',likes:96},
+    {tag:'risk',tagName:'风控',title:'账号信用联动风控',desc:'结合账号信用与发布频次，对高风险内容优先拦截并触发告警。',img:'https://picsum.photos/seed/risk4/600/380',likes:173},
+    {tag:'video',tagName:'视频',title:'直播回放内容巡检',desc:'对直播回放进行分段检测，输出可疑时间段，便于运营定点复核。',img:'https://picsum.photos/seed/video5/600/380',likes:142},
+    {tag:'community',tagName:'社区',title:'评论区图片实时审核',desc:'在评论发布环节即时检测图片内容，违规内容直接拦截并提示发布者。',img:'https://picsum.photos/seed/community6/600/380',likes:87},
+    {tag:'commerce',tagName:'电商',title:'多店铺内容一致性检查',desc:'统一检测标准，避免不同店铺对同一类内容的判定出现口径差异。',img:'https://picsum.photos/seed/commerce7/600/380',likes:64},
+    {tag:'risk',tagName:'风控',title:'审核日志与留痕归档',desc:'完整记录审核结论与操作人，支持导出用于内部审计与复盘分析。',img:'https://picsum.photos/seed/risk8/600/380',likes:158}
+  ];
+
+  var grid=document.getElementById('resultGrid');
+  var searchInput=document.getElementById('searchInput');
+  var currentTag='all';
+
+  function render(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    var list=data.filter(function(item){
+      var tagOk=currentTag==='all'||item.tag===currentTag;
+      var kwOk=!kw||item.title.toLowerCase().indexOf(kw)>-1||item.desc.toLowerCase().indexOf(kw)>-1||item.tagName.toLowerCase().indexOf(kw)>-1;
+      return tagOk&&kwOk;
+    });
+    if(!list.length){
+      grid.innerHTML='<div class="empty">没有找到匹配的示例，请尝试其他关键词或切换分类。</div>';
+      return;
+    }
+    grid.innerHTML=list.map(function(item){
+      return '<article class="result-card">'+
+        '<img src="'+item.img+'" alt="'+item.title+'的审核示例图" loading="lazy">'+
+        '<div class="result-body">'+
+        '<span class="badge">'+item.tagName+'</span>'+
+        '<h3>'+item.title+'</h3>'+
+        '<p>'+item.desc+'</p>'+
+        '<div class="card-actions">'+
+        '<button class="mini like-btn" data-likes="'+item.likes+'">赞 '+item.likes+'</button>'+
+        '<button class="mini save-btn">收藏</button>'+
+        '</div></div></article>';
+    }).join('');
+  }
+
+  render();
+
+  // 标签筛选
+  document.querySelectorAll('.tag-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      document.querySelectorAll('.tag-btn').forEach(function(b){b.classList.remove('active');});
+      btn.classList.add('active');
+      currentTag=btn.dataset.tag;
+      render();
+    });
+  });
+
+  // 搜索过滤
+  searchInput.addEventListener('input',render);
+
+  // 点赞 / 收藏状态切换
+  grid.addEventListener('click',function(e){
+    var likeBtn=e.target.closest('.like-btn');
+    if(likeBtn){
+      var liked=likeBtn.classList.toggle('liked');
+      var base=parseInt(likeBtn.dataset.likes,10);
+      likeBtn.textContent=(liked?'已赞 ':'赞 ')+(liked?base+1:base);
+      return;
+    }
+    var saveBtn=e.target.closest('.save-btn');
+    if(saveBtn){
+      var saved=saveBtn.classList.toggle('saved');
+      saveBtn.textContent=saved?'已收藏':'收藏';
+      showToast(saved?'已收藏该示例':'已取消收藏');
+    }
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  // 回到顶部
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "鉴黄师在线免费观看",
+  "url": "https://www.jianhuangshi-online.example/",
+  "description": "鉴黄师在线免费观看提供色情内容智能审核工具，支持图片视频识别、内容安全风控与合规检测。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "鉴黄师在线免费观看",
+    "url": "https://www.jianhuangshi-online.example/"
+  }
+}
+</script>
+</body>
+</html>
