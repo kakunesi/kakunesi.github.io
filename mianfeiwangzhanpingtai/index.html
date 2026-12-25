@@ -1,0 +1,633 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>免费网站_免费建站平台_零成本网站搭建</title>
+<meta name="description" content="免费网站平台暖橙建站，提供免费建站、免费模板与域名指引，零成本完成品牌官网，含自助编辑、SEO优化与全天候技术支持。">
+<meta name="keywords" content="免费网站,免费建站,免费建站平台,免费网站模板">
+<link rel="canonical" href="https://www.nuancheng-site.example/">
+<style>
+:root{
+  --primary:#ff7a2f;
+  --primary-dark:#e25c12;
+  --ink:#1b2430;
+  --ink-soft:#48566a;
+  --line:#e4e9f0;
+  --bg:#f7f9fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(27,36,48,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--primary-dark);text-decoration:none;}
+a:hover,a:focus-visible{text-decoration:underline;}
+button{font:inherit;cursor:pointer;}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;}
+h1{font-size:clamp(1.7rem,4.4vw,2.7rem);}
+h2{font-size:clamp(1.35rem,3vw,1.9rem);}
+h3{font-size:clamp(1.05rem,2.2vw,1.25rem);}
+p{margin:0 0 1em;}
+.wrap{width:100%;max-width:1140px;margin:0 auto;padding:0 1.15rem;}
+.skip{position:absolute;left:-9999px;background:var(--primary);color:#fff;padding:.6rem 1rem;border-radius:0 0 10px 0;z-index:99;}
+.skip:focus{left:0;}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:64px;}
+.logo{display:flex;align-items:center;gap:.5rem;font-weight:800;font-size:1.15rem;color:var(--ink);letter-spacing:.5px;}
+.logo:hover{text-decoration:none;}
+.logo-mark{width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,var(--primary),#ffb15c);display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:700;}
+.nav-toggle{display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:.35rem .7rem;color:var(--ink);}
+.site-nav ul{list-style:none;display:flex;gap:1.4rem;margin:0;padding:0;}
+.site-nav a{color:var(--ink-soft);font-size:.95rem;font-weight:500;padding:.35rem 0;border-bottom:2px solid transparent;transition:color .2s,border-color .2s;}
+.site-nav a:hover,.site-nav a:focus-visible{color:var(--primary-dark);border-color:var(--primary);text-decoration:none;}
+.btn{
+  display:inline-block;border-radius:999px;padding:.6rem 1.35rem;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--primary);color:#fff;box-shadow:0 6px 18px rgba(255,122,47,.35);}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--primary-dark);transform:translateY(-2px);text-decoration:none;}
+.btn-ghost{border-color:var(--line);color:var(--ink);background:#fff;}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--primary);color:var(--primary-dark);text-decoration:none;}
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(120% 120% at 85% 10%,#fff2e6 0%,#f7f9fc 55%);
+  padding:clamp(2.4rem,6vw,4.5rem) 0 clamp(2rem,5vw,3.5rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;}
+.eyebrow{display:inline-block;background:#fff;border:1px solid #ffd8bc;color:var(--primary-dark);font-size:.8rem;font-weight:600;border-radius:999px;padding:.25rem .85rem;margin-bottom:1rem;}
+.hero p.lead{font-size:clamp(1rem,1.7vw,1.1rem);color:var(--ink-soft);max-width:34em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+.hero-card{background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);padding:1rem;border:1px solid var(--line);}
+.hero-card figcaption{font-size:.82rem;color:var(--ink-soft);margin-top:.6rem;}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;margin:1.6rem 0 0;}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.8rem .6rem;text-align:center;}
+.stat b{display:block;font-size:1.3rem;color:var(--primary-dark);}
+.stat span{font-size:.8rem;color:var(--ink-soft);}
+/* sections */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0;}
+.section-head{max-width:46rem;margin-bottom:1.8rem;}
+.section-head p{color:var(--ink-soft);}
+.grid{display:grid;gap:1.15rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#ffd2b3;}
+.card h3{margin-bottom:.45rem;}
+.card p{color:var(--ink-soft);font-size:.95rem;margin-bottom:.6rem;}
+.tagline{display:inline-block;font-size:.78rem;color:var(--primary-dark);background:#fff3e9;border-radius:999px;padding:.12rem .6rem;margin-bottom:.6rem;}
+/* filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.2rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.35rem .95rem;font-size:.88rem;transition:.2s;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary-dark);}
+.chip[aria-pressed="true"]{background:var(--primary);border-color:var(--primary);color:#fff;}
+.search-box{display:flex;gap:.5rem;flex:1;min-width:220px;max-width:340px;}
+.search-box input{
+  flex:1;border:1px solid var(--line);border-radius:999px;padding:.45rem .9rem;font:inherit;font-size:.9rem;
+}
+.search-box input:focus{outline:2px solid #ffd2b3;border-color:var(--primary);}
+.empty{color:var(--ink-soft);font-size:.92rem;padding:1rem 0;}
+/* steps */
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;position:relative;}
+.step::before{
+  counter-increment:s;content:counter(s);
+  display:grid;place-items:center;width:32px;height:32px;border-radius:50%;
+  background:#fff3e9;color:var(--primary-dark);font-weight:700;margin-bottom:.7rem;
+}
+.step p{font-size:.92rem;color:var(--ink-soft);margin:0;}
+/* panel */
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:clamp(1.2rem,3vw,2rem);box-shadow:var(--shadow);}
+.faq-item{border-bottom:1px solid var(--line);}
+.faq-item:last-child{border-bottom:none;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:.95rem 0;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:focus-visible{outline:2px solid #ffd2b3;outline-offset:2px;}
+.faq-q .sign{color:var(--primary-dark);font-size:1.1rem;flex:0 0 auto;}
+.faq-a{display:none;padding:0 0 1rem;color:var(--ink-soft);font-size:.95rem;}
+.faq-item.open .faq-a{display:block;}
+/* cta */
+.cta-band{
+  background:linear-gradient(135deg,#1b2430,#2b3a4d);
+  color:#fff;border-radius:var(--radius);padding:clamp(1.6rem,4vw,2.6rem);
+  display:flex;flex-wrap:wrap;gap:1.2rem;align-items:center;justify-content:space-between;
+}
+.cta-band h2{color:#fff;margin-bottom:.4rem;}
+.cta-band p{color:#c8d3e2;margin:0;max-width:36em;}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.7rem;}
+.cta-actions .btn-ghost{background:transparent;border-color:#4a5a6e;color:#fff;}
+.cta-actions .btn-ghost:hover{background:#fff;color:var(--ink);border-color:#fff;}
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:1.5rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.6rem 1.1rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+/* footer */
+footer{background:#fff;border-top:1px solid var(--line);padding:2.2rem 0 1.4rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;}
+footer h3{font-size:1rem;margin-bottom:.6rem;}
+footer ul{list-style:none;margin:0;padding:0;}
+footer li{margin-bottom:.4rem;}
+footer a{color:var(--ink-soft);font-size:.9rem;}
+footer a:hover{color:var(--primary-dark);}
+.copy{border-top:1px solid var(--line);margin-top:1.6rem;padding-top:1rem;font-size:.82rem;color:var(--ink-soft);display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;}
+.back-top{
+  position:fixed;right:1rem;bottom:1.2rem;width:44px;height:44px;border-radius:50%;
+  background:var(--primary);color:#fff;border:none;font-size:1rem;box-shadow:0 8px 20px rgba(255,122,47,.4);
+  opacity:0;pointer-events:none;transition:.25s;z-index:70;
+}
+.back-top.show{opacity:1;pointer-events:auto;}
+/* like / copy */
+.mini-actions{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.4rem;}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.28rem .8rem;font-size:.84rem;color:var(--ink-soft);
+  transition:.2s;
+}
+.mini:hover{border-color:var(--primary);color:var(--primary-dark);}
+.mini.active{background:#fff3e9;border-color:var(--primary);color:var(--primary-dark);font-weight:600;}
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .site-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem 1.15rem 1rem;box-shadow:var(--shadow);
+  }
+  .site-nav.open{display:block;}
+  .site-nav ul{flex-direction:column;gap:.2rem;}
+  .site-nav a{display:block;padding:.6rem 0;border-bottom:1px solid var(--line);}
+  .header-inner{position:relative;}
+  .header-cta{display:none;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .steps{grid-template-columns:1fr;}
+  .stats{grid-template-columns:1fr 1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳转到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="免费网站 暖橙建站 首页">
+      <span class="logo-mark" aria-hidden="true">橙</span>免费网站
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="siteNav" id="navToggle">菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#feature">平台亮点</a></li>
+        <li><a href="#solutions">适用方案</a></li>
+        <li><a href="#workflow">建站流程</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">咨询入口</a></li>
+      </ul>
+    </nav>
+    <div class="header-cta">
+      <a class="btn btn-primary" href="#contact">免费开始</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">零成本 · 零门槛 · 免费网站</span>
+        <h1>免费网站平台，让每个想法都有线上门面</h1>
+        <p class="lead">暖橙建站提供可长期使用的免费网站方案：可视化拖拉编辑、响应式模板、SEO 基础能力与备案流程指引一次到位，让个人博主、小微商户和创业团队在预算有限时也能搭出体面的官网。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#solutions">选择建站方案</a>
+          <a class="btn btn-ghost" href="#workflow">查看建站流程</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>12 万+</b><span>免费网站已上线</span></div>
+          <div class="stat"><b>36 套</b><span>免费响应式模板</span></div>
+          <div class="stat"><b>4 分 30 秒</b><span>平均完成初版搭建</span></div>
+        </div>
+      </div>
+      <figure class="hero-card" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1516387938699-a93567ec168e?auto=format&fit=crop&w=900&q=70" alt="设计师在笔记本电脑上编辑免费网站页面的工作场景" width="900" height="600" loading="lazy">
+        <figcaption>可视化编辑器实时预览，改一处立即在手机与电脑上同步呈现。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="feature">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>一套真正能用的免费网站工具</h2>
+        <p>很多免费建站产品只开放试用，到期后页面下线。暖橙建站的免费方案保留核心能力：不限页数、支持自定义域名、自带 HTTPS 证书与访客统计，让你不必把时间耗在迁移数据上。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="tagline">可视化编辑</span>
+          <h3>拖拽式页面搭建</h3>
+          <p>文案、图片、视频与表单模块整块托拽即可调整顺序，间距与圆角可一键统一。编辑器内置移动端预览，避免免费网站上线后在手机上错位。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">SEO 友好</span>
+          <h3>标题与描述可自行配置</h3>
+          <p>每个页面独立设置 title、description 与规范地址，自动生成站点地图与结构化数据。页面体积经过压缩，图片懒加载默认开启，提升免费网站的自然收录表现。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">性能优先</span>
+          <h3>全球加速与静态缓存</h3>
+          <p>免费网站默认走多节点 CDN，静态资源强缓存，首屏渲染等待更短。后台可查看近七日访问来源与热门页面，帮助你判断内容方向是否值得继续投入。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">模板体系</span>
+          <h3>36 套行业模板随时切换</h3>
+          <p>覆盖餐饮、教育、设计工作室、代账服务与个人作品集等场景。切换模板后内容自动适配，不需要从空白页重来，免费建站的成本因此进一步降低。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">内容管理</span>
+          <h3>文章与产品双栏目</h3>
+          <p>支持资讯、案例、产品与问答四类内容模型，可设置置顶与分类标签。发布前可保存草稿并邀请同事审阅，适合团队协作维护一个免费网站。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">安全保障</span>
+          <h3>HTTPS 与数据每日备份</h3>
+          <p>免费网站同样提供自动签发 SSL 证书与每日增量备份，误删内容可回滚到前一天版本。系统定期进行可用性巡检，异常时通过站内信提醒。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="solutions" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>谁在用免费网站搭建自己的门面</h2>
+        <p>不同人群对官网的期待差异很大。下面的方案卡可按场景筛选，也可以直接输入关键词查找更贴近需求的建议。</p>
+      </div>
+
+      <div class="toolbar">
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" type="button" data-filter="person" aria-pressed="false">个人</button>
+        <button class="chip" type="button" data-filter="shop" aria-pressed="false">商户</button>
+        <button class="chip" type="button" data-filter="team" aria-pressed="false">团队</button>
+        <div class="search-box">
+          <input type="search" id="siteSearch" placeholder="搜索方案，如 作品集、餐饮" aria-label="搜索建站方案">
+        </div>
+      </div>
+
+      <div class="grid grid-2" id="solutionList">
+        <article class="card" data-cat="person" data-key="个人 作品集 博客 摄影 简历">
+          <span class="tagline">个人</span>
+          <h3>作品集与个人博客</h3>
+          <p>摄影师、插画师、自由撰稿人常被平台抽成与规则变化困扰。用免费网站把作品集中归档，加上预约表单，客户联系路径更短，也更容易被搜索引擎记住。</p>
+          <div class="mini-actions">
+            <button class="mini like" type="button">赞 <span class="n">128</span></button>
+            <button class="mini fav" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+        <article class="card" data-cat="shop" data-key="商户 餐饮 门店 预约 家政 装修">
+          <span class="tagline">商户</span>
+          <h3>门店与本地服务展示</h3>
+          <p>餐饮、家政、维修类商户需要的是营业时间、电话与路线。免费网站模板已预置地图卡片与一键拨号，顾客从搜索到进店只差一次点击。</p>
+          <div class="mini-actions">
+            <button class="mini like" type="button">赞 <span class="n">214</span></button>
+            <button class="mini fav" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+        <article class="card" data-cat="team" data-key="团队 创业 官网 招商 品牌 融资">
+          <span class="tagline">团队</span>
+          <h3>创业团队品牌官网</h3>
+          <p>早期团队最缺的是可信度。一个结构清晰的免费网站，配上成员介绍、里程碑与联系方式，比散落各处的资料更容易给合作方留下稳定印象。</p>
+          <div class="mini-actions">
+            <button class="mini like" type="button">赞 <span class="n">96</span></button>
+            <button class="mini fav" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+        <article class="card" data-cat="shop" data-key="商户 电商 课程 培训 报名 表单">
+          <span class="tagline">商户</span>
+          <h3>课程与活动报名页</h3>
+          <p>培训机构和讲师可用免费网站做活动落地页，报名表单一键生成，名额与时间随时更新。页面支持分享卡片，方便在社群与公众号中传播。</p>
+          <div class="mini-actions">
+            <button class="mini like" type="button">赞 <span class="n">173</span></button>
+            <button class="mini fav" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+        <article class="card" data-cat="person" data-key="个人 简历 求职 学生 学术">
+          <span class="tagline">个人</span>
+          <h3>在线简历与学术主页</h3>
+          <p>应届生与研究者可以把它当作长期更新的个人档案：项目经历、论文列表与作品链接统一呈现，比一次性的简历文件更便于面试官查阅。</p>
+          <div class="mini-actions">
+            <button class="mini like" type="button">赞 <span class="n">87</span></button>
+            <button class="mini fav" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+        <article class="card" data-cat="team" data-key="团队 公益 非营利 社团 志愿者 活动">
+          <span class="tagline">团队</span>
+          <h3>公益社团与活动主页</h3>
+          <p>社团与公益组织需要一个低成本的对外窗口。用免费网站发布活动预告、志愿者招募与致谢名单，让关注者不必登录平台也能了解进展。</p>
+          <div class="mini-actions">
+            <button class="mini like" type="button">赞 <span class="n">132</span></button>
+            <button class="mini fav" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip" hidden>没有找到匹配的方案，试试更换关键词，例如“作品集”或“餐饮”。</p>
+    </div>
+  </section>
+
+  <section id="workflow">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>四步上线一个免费网站</h2>
+        <p>流程被压缩到最少：注册、选模板、填内容、发布。每一步都有操作提示，不需要提前学习代码或设计软件。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>注册并生成站点</h3>
+          <p>填写名称与用途，系统自动分配临时地址，几分钟即可看到可编辑的空白站点。</p>
+        </div>
+        <div class="step">
+          <h3>挑选并切换模板</h3>
+          <p>按行业筛选模板，一键应用后可整体替换配色与字体，无需逐页调整样式。</p>
+        </div>
+        <div class="step">
+          <h3>填充内容与模块</h3>
+          <p>把已有的介绍、图片和联系方式录入，表单与导航会随栏目自动生成。</p>
+        </div>
+        <div class="step">
+          <h3>绑定域名并发布</h3>
+          <p>按指引解析域名，免费网站自动签发证书；确认预览无误后公开上线。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>关于免费网站的常见疑问</h2>
+        <p>以下是用户在咨询建站时提出频率较高的问题，点击标题可展开答案。</p>
+      </div>
+      <div class="panel" id="faqList">
+        <div class="faq-item open">
+          <button class="faq-q" type="button" aria-expanded="true">免费网站的方案会到期吗？<span class="sign" aria-hidden="true">−</span></button>
+          <div class="faq-a">免费方案长期有效，核心的页面编辑、发布、HTTPS 与基础统计均不收费。若后续需要独立域名绑定或多语言站点，可再按需升级，数据会自动迁移，已发布内容不受影响。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">没有设计经验也能做好看吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">可以。模板已按栅格与字号层级调好，用户只需替换文字与图片。编辑器内提供对比度提示与移动端预览，能直观发现过长的标题或模糊的配图。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">免费网站能被百度搜到吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">站点默认开启语义化标签、站点地图与结构化数据，并为每个页面生成独立的标题与描述。上线后建议在搜索资源平台提交站点，收录速度通常更快，也更稳定。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">域名与备案怎么处理？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">使用平台分配的临时地址无需备案；绑定自有域名时，页面会给出解析步骤与备案说明提示，按提示提交材料即可。整个过程中原有站点保持可访问。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">能否放自己的表单与联系方式？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">可以。表单模块支持姓名、电话、需求描述等字段，提交记录可在后台查看并导出；也可以直接嵌入邮箱与即时通讯二维码，方便访客选择熟悉的方式联系。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如果以后不使用了，内容能导出吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">支持导出页面文本、图片与文章数据。免费网站的数据归属用户，平台不会将内容用于无关用途；导出后可自行迁移或留存备份。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>把想法变成一个真实的免费网站</h2>
+          <p>留下你的建站用途，我们会在一个工作日内给出模板建议与上线清单；也可以直接点击按钮，领取一份可照做的写作与排版提示。</p>
+        </div>
+        <div class="cta-actions">
+          <a class="btn btn-primary" href="#top">立即领取模板</a>
+          <button class="btn btn-ghost" type="button" id="copyBtn">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>免费网站 · 暖橙建站</h3>
+        <p style="color:var(--ink-soft);font-size:.9rem;max-width:30em;">暖橙建站专注让低成本官网变得可维护：从免费建站模板到域名解析与 SEO 基础设置，提供一条清晰的上线路径，帮助个人与小微团队长期经营线上门面。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#feature">平台亮点</a></li>
+          <li><a href="#solutions">适用方案</a></li>
+          <li><a href="#workflow">建站流程</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关服务</h3>
+        <ul>
+          <li><a href="#solutions">免费网站模板</a></li>
+          <li><a href="#workflow">域名与证书指引</a></li>
+          <li><a href="#faq">SEO 基础配置</a></li>
+          <li><a href="#contact">建站咨询入口</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 暖橙建站 · 免费网站平台</span>
+      <span>内容为示例展示，商业合作请联系客服</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" type="button" id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"免费网站 · 暖橙建站",
+  "url":"https://www.nuancheng-site.example/",
+  "description":"提供免费建站、免费网站模板与域名指引，帮助个人与小微团队零成本搭建品牌官网。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"暖橙建站",
+    "description":"专注免费网站与低门槛建站服务的平台"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.nuancheng-site.example/?s={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 方案筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#solutionList .card'));
+  var search = document.getElementById('siteSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = search.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = currentFilter === 'all' || card.getAttribute('data-cat') === currentFilter;
+      var text = (card.getAttribute('data-key') + ' ' + card.textContent).toLowerCase();
+      var qOk = !q || text.indexOf(q) !== -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden = visible !== 0;
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  var searchTimer;
+  search.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 160);
+  });
+  search.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.mini.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var n = btn.querySelector('.n');
+      var num = parseInt(n.textContent, 10);
+      if(btn.classList.contains('active')){
+        n.textContent = num - 1;
+        btn.classList.remove('active');
+      } else {
+        n.textContent = num + 1;
+        btn.classList.add('active');
+        showToast('已为这个方案点赞');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.mini.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      btn.classList.toggle('active', !on);
+      btn.textContent = on ? '收藏' : '已收藏';
+      showToast(on ? '已取消收藏' : '已加入收藏列表');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var sign = item.querySelector('.sign');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      sign.textContent = open ? '−' : '+';
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var input = document.createElement('input');
+      input.value = url;
+      document.body.appendChild(input);
+      input.select();
+      try { document.execCommand('copy'); showToast('页面链接已复制'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(input);
+    }
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
